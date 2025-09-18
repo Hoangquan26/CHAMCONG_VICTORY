@@ -1,0 +1,25 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+}
+
+html, body, #__next {
+  height: 100%;
+}
+
+body {
+  @apply bg-white text-gray-900; 
+  padding-bottom: max(env(safe-area-inset-bottom), 0px);
+  overflow-x: hidden;
+}
+
+.container {
+  @apply mx-auto px-4;
+}
+
+/* Subtle motion + focus styles */
+.tap-active:active { transform: translateY(1px); }
+.focus-ring { @apply focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-500/60 focus-visible:ring-offset-2; }
